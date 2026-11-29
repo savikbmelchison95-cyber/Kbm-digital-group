@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://savikbmelchison95-cyber.github.io/Kbm-digital-group/sitemap.xml

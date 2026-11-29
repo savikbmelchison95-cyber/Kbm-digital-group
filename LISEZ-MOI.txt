@@ -1,0 +1,32 @@
+KBM DIGITAL GROUP — PACK FINAL DU SITE
+
+Fichiers à placer à la racine du dépôt GitHub Kbm-digital-group :
+- index.html
+- robots.txt
+- sitemap.xml
+
+Le fichier index.html comprend :
+- les balises SEO et Open Graph ;
+- la vérification Google Search Console existante ;
+- les données structurées de l'organisation ;
+- les versions française et anglaise ;
+- les boutons WhatsApp et e-mail ;
+- les liens Instagram, Facebook et TikTok ;
+- une navigation mobile et des améliorations d'accessibilité.
+
+Coordonnées intégrées :
+WhatsApp : +229 01 50 29 64 78
+E-mail : savikbmlexcellents@gmail.com
+Instagram : https://www.instagram.com/kbmdigitalgroup/
+Facebook : https://www.facebook.com/profile.php?id=61595790945305
+TikTok : https://www.tiktok.com/@kbmdigitalgroup
+
+IMPORTANT :
+1. Décompressez ce ZIP.
+2. Remplacez l'ancien index.html à la racine du dépôt.
+3. Ajoutez robots.txt et sitemap.xml à la racine.
+4. Faites Commit changes.
+5. Attendez la publication de GitHub Pages.
+6. Dans Google Search Console, inspectez l'URL de la page d'accueil et demandez une nouvelle indexation.
+
+La balise de vérification Google Search Console déjà fournie est conservée. Ne partagez jamais de mot de passe ou de code privé.
